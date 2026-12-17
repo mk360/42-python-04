@@ -20,7 +20,7 @@ if __name__ == "__main__":
                 new_filefd = open(new_filename, "w")
                 new_filefd.write("\n".join(lines))
                 new_filefd.close()
-                print("File saved, thank you and goodbye.")
+                print(f"Data saved in file {filename}.")
             else:
                 print("New file not saved.")
         except Exception as e:
