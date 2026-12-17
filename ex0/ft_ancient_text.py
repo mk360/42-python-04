@@ -6,8 +6,8 @@ if __name__ == "__main__":
         filename = sys.argv[1]
         filehandler = None
         try:
-            filehandler = open(filename, "r")
             print(f"Accessing file {filename}")
+            filehandler = open(filename, "r")
             file_content = filehandler.read()
             print(file_content)
         except Exception as e:
@@ -18,3 +18,5 @@ if __name__ == "__main__":
                 filehandler.close()
                 print("----------------")
                 print(f"File {filename} closed.")
+    else:
+        print("Usage: ft_ancient_text.py <filename>")
